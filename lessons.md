@@ -129,11 +129,6 @@ The "why" matters more than the wording: when a new case comes up, reason from t
 - **Why:** asked for a fun voice message, an agent rendered a long audio file and sent it as an attachment. The user only wanted it in the normal spoken answer.
 - **How to apply:** attachments are for things to look at or keep.
 
-### Take "stop everything" whole
-- **Rule:** when the user says they are going to bed and asks to stop everything, stop what runs for them, then shut the computer down, with a delay so the spoken answer reaches their phone first.
-- **Why:** an agent closed only one app; the laptop stayed on, and the user said it should have been shut down.
-- **How to apply:** first check that no session is still working and no window holds unsaved work.
-
 ## Facts and sources
 
 ### Never fill a gap with a likely guess

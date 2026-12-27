@@ -101,7 +101,6 @@ A recurring declaration triggers a reply format the user can rely on, without be
 - In a session with a voice orb ([agent-orbs](https://github.com/BastienSegura/agent-orbs)), anything made for the user to look at (a page, a chart, a shortlist, a document) also goes to their phone, without being asked. A set of things to look through goes as **one single phone-sized PDF**, printed headless; a single picture goes as an image. A link alone is not enough.
 - A requested "voice message" is the orb's spoken answer, kept short, not an audio file.
 - A simple voice command gets a simple spoken answer ("Done."); say more aloud only when something went wrong or needs a choice.
-- **"Stop everything" means everything**: when the user goes to bed and asks to stop everything, stop what runs for them, then shut the computer down after a delay, once the spoken answer has reached the phone. Check first that no session is still working and nothing holds unsaved work.
 
 ## "The knowledge base"
 
