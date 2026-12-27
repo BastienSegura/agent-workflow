@@ -1,6 +1,6 @@
 # Talk — portable requirements
 
-This document is the source of truth for the expected Talk behaviour across conversations and computers. Keep it independent of any particular implementation: no machine paths, installation commands, source code, engine names, model identifiers, or platform-specific setup. A compatible local implementation may differ between computers.
+These are the requirements for Talk, spoken commentary while an agent works, across conversations and computers. No implementation is included: build one that meets them, or leave Talk out. Keep it independent of any particular implementation: no machine paths, installation commands, source code, engine names, model identifiers, or platform-specific setup. A compatible local implementation may differ between computers.
 
 ## Activation and scope
 
@@ -63,7 +63,7 @@ This document is the source of truth for the expected Talk behaviour across conv
 
 ## Portability and acceptance
 
-- Store these requirements in the repository and make them discoverable from the repository's assistant instructions and tools index.
+- Store these requirements in the user's repository and make them discoverable from its assistant instructions.
 - Keep machine-specific implementation and installation details outside this document and outside the repository's Talk requirements.
 - Access to the repository carries the requirements, not a ready-to-run voice installation. On another computer, check for a compatible local speech facility before claiming that Talk works there.
 - Verify independent sentence generation, content order, natural pauses, non-blocking submission, conversation isolation, cancellation, and clear failure reporting when establishing or changing an implementation.

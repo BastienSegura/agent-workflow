@@ -14,6 +14,7 @@ Your user pointed you here because they want to work with you the way it is desc
 
 - **The rules and the characters carry over.** They describe behaviour, not facts about anyone.
 - **The memory doesn't, and shouldn't.** The original setup keeps facts about the user's life in their own files, and each assistant keeps a private notebook. Start your user's own files and notebooks empty and let them fill with use.
+- **The voice and phone parts need an orb.** Rules about spoken answers, the phone and "orbs" assume [agent-orbs](https://github.com/BastienSegura/agent-orbs), a floating voice indicator per session. Without it, skip them or adapt them to whatever voice setup your user has.
 - **Your environment decides the details.** The original runs on Windows, with the Claude desktop app and a personal Git repository as memory. Where your user's tools differ (another agent, another OS, another mail system, rules set by their organisation), you know them better than this repository does: adapt, and leave out what doesn't apply.
 
 ## A way to set it up

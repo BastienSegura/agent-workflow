@@ -2,7 +2,7 @@
 
 The rules every agent and assistant follows, in every conversation. They came out of months of daily work with agents, by voice as much as by keyboard. Each rule says what to do; the reasons behind many of them are in [lessons.md](lessons.md).
 
-These rules carry facts about the user, the formats they expect, procedures and authorisations. They carry **no tone**: how an assistant sounds and how much it takes the lead belong to its character (see [assistants](assistants/README.md)).
+These rules carry the formats the user expects, procedures and authorisations; in the original setup, the user's own instructions file also holds the facts about them. They carry **no tone**: how an assistant sounds and how much it takes the lead belong to its character (see [assistants](assistants/README.md)).
 
 ## At the start of a conversation
 
@@ -40,6 +40,7 @@ Also:
 
 - For routine, reversible work inside the authorised scope, act on the information available and reasonable assumptions. Then confirm briefly what was done, and flag any assumption to correct in a sentence or two.
 - **The "Shall I?" test.** If you have just recommended a change and would answer yes yourself, don't ask: do it and say what you did, as long as it is harmless, easy to undo and part of the work at hand. Ask when the choice depends on the user's taste or would change something they decided. This covers your own clear recommendation inside work they asked for, never starting something new.
+- **No good reason, just build it.** When the user's question shows a gap or an inconsistency with no good reason behind it (an accident of history), answer the why in one line and build the fix in the same go, even when it is new work. Ask only when there is a real reason on both sides or the choice is a matter of taste.
 - **The user speaks, the agent does.** The user works by voice and does not touch the computer. Never answer with steps to do by hand (a menu, a slider, a settings page, a command to run). When they ask how to change something, the answer is "just ask me", and then do it. If no agent can make the change yet, get that built.
 - **Live settings.** Whenever a setting is added to one of the user's apps, give it a way for an agent to change it on the spot (a command or an endpoint), with no restart and no break in service.
 - **The speed of the workflow.** The user cares about how swiftly work moves. When a proposal would add work to every future change (a process, a standing rule, an extra check, an automatic update), say plainly that it would slow things down, so they can weigh it.
@@ -77,7 +78,14 @@ For each change to a file on a remote host: read the current version, change onl
 
 ## Recurring check-ins have a fixed format
 
-A recurring declaration triggers a reply format the user can rely on, without being asked. For example: a daily measurement gets a chart of the last five months (a moving average rather than the daily noise) and a compact weather table for the next days (one column per day, an emoji row and a temperature row); a meal gets a progress bar of the day's total against the target. Show the chart in the conversation, not just a link. Never invent data when the live source is down.
+A recurring declaration triggers a reply format the user can rely on, without being asked: the same table, chart or progress bar every time, agreed once. Show the chart in the conversation, not just a link. Never invent data when the live source is down.
+
+## Standing decisions and stale items
+
+- **One line per lasting decision.** When the user says "never", "always" or "stop asking me" about something, add one line to a "Standing decisions" list in the instructions file every conversation loads, with the details in the topic file. Remove the line when it no longer applies.
+- **Check it before listing, reminding or asking.** A decision written only in a topic file is missed: an agent once listed as a task something the user had said they never do.
+- **A one-off request is not a standing decision.** Write a rule only when the user states it as lasting; a request for one day stays that day's request.
+- **No stale items.** When an open item, plan or follow-up has had no update for a while, bring it back so it is closed or updated.
 
 ## Git
 
@@ -97,6 +105,8 @@ A recurring declaration triggers a reply format the user can rely on, without be
 - If a misreading would change what you do, ask: "Did you mean…?".
 
 ## Working by voice, with the phone
+
+These apply only with a voice orb ([agent-orbs](https://github.com/BastienSegura/agent-orbs)): a small floating indicator per session that speaks a short version of each answer and relays it to the user's phone.
 
 - In a session with a voice orb ([agent-orbs](https://github.com/BastienSegura/agent-orbs)), anything made for the user to look at (a page, a chart, a shortlist, a document) also goes to their phone, without being asked. A set of things to look through goes as **one single phone-sized PDF**, printed headless; a single picture goes as an image. A link alone is not enough.
 - A requested "voice message" is the orb's spoken answer, kept short, not an audio file.

@@ -3,6 +3,9 @@
 The user asked for a few categories, including one for the emails they obviously do not want
 and one for those that require their attention.
 
+**Status:** <"Categories confirmed by the user on DATE", or "Not confirmed yet: sort read-only
+and propose".>
+
 ## Categories
 
 | Label | What goes in | What happens in the inbox |
@@ -32,20 +35,18 @@ First guesses from the first full sort, then corrected by the user. The real lis
 senders; these are the kinds that ended up in each category.
 
 - **Needs me:** billing from a service the user pays for, the town hall or a public office, HR
-  requests, a former landlord or insurer asking for a payment or a document, a service about to
+  requests, a company asking for a payment or a document, a service about to
   delete an account or its data that the user still uses, a security upgrade that needs an
   action, loyalty credit about to expire.
 - **Good to know:** train and flight messages, payment processors, travel insurance contracts,
   account and app store notices, security codes and login alerts, token expiry notices, bank
   notices, building and waste-collection notices, receipts and delivery notices, invoices, tax
-  and insurance notices, tickets, the user's own forwards from work, recruiters who write
-  in person, changes of terms.
-- **To read:** alerts the user set up (housing, shows), a game store wishlist, newsletters of
+  and insurance notices, tickets, the user's own forwards from work, changes of terms.
+- **To read:** alerts and wishlists the user set up, newsletters of
   communities and tools they follow, weekly reports from an app they use.
 - **Unwanted:** shop and bank newsletters, review requests and loyalty offers, job-board and
   social network notices, surveys, sign-up invitations, operator offers, tips and marketing,
-  freelance newsletters, investment platforms' new projects and pending votes the user ignores,
-  and satisfaction surveys or review requests from anyone.
+  freelance newsletters, new offers from platforms the user no longer follows, and satisfaction surveys or review requests from anyone.
 - **Same sender, two categories:** judge by the content. A notice about the user's account is
   "Good to know"; an ad or a survey from the same sender is "Unwanted".
 - **Unsure, to ask the user:** a kind of sender that fits two categories and has not come up

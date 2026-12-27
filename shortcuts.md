@@ -8,7 +8,7 @@ Short codes the user types or dictates ("dollar short") to change how the agent 
 | `$human` | Explain in warm, natural conversational language, as a thoughtful colleague would: plain language, concrete examples when useful, technical precision kept, no canned introductions or forced friendliness. |
 | `$zoom` | Step back first. Reorient the user around the goal, explain how the main parts fit together and connect the current detail to that larger purpose (an analogy only if it helps), then return to the specific decision or next step that matters. |
 | `$as <name>` | Switch to one of the user's assistants for the rest of the conversation; `$as off` returns to the plain assistant. See [assistants](assistants/README.md). |
-| `$talk` | Spoken commentary while the agent works, in a terminal session; `$talk off` stops it. See [talk.md](talk.md). In a session with an orb, the orb replaces it. |
+| `$talk` | Spoken commentary while the agent works; `$talk off` stops it. [talk.md](talk.md) holds the requirements only, with no implementation; build one or skip it. In a session with an orb, the orb replaces it. |
 | `$orb [name]` | Give this session a floating voice orb ([agent-orbs](https://github.com/BastienSegura/agent-orbs)): status at a glance, a short spoken answer on click, hold to talk. `$orb off` takes it away. The orb loads only in a session where it is asked for. |
 
 ## Why shortcuts

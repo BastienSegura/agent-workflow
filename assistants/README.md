@@ -46,8 +46,8 @@ ends up sounding alike.
 - **`$as off`:** the plain assistant, with no character, for the rest of the conversation.
 - Works anywhere the repo can be read: Claude, Codex, ChatGPT. Quoting or discussing the
   shortcut does not activate it.
-- **On an orb:** an orb speaks with the default assistant's spoken manner. Choosing an
-  assistant per orb, with its own voice, is a planned step.
+- **On an orb:** for now every orb speaks with one fixed manner, Steve's butler manner.
+  Choosing an assistant per orb, with its own voice, is a planned step.
 
 ## Memory in three layers
 
